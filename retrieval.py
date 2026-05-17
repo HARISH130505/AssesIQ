@@ -7,7 +7,6 @@ import logging
 from typing import List, Dict, Any
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
 
 from collections import Counter
 
