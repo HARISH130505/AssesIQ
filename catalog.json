@@ -1,0 +1,2211 @@
+[
+  {
+    "id": 1,
+    "name": "General Ability Test (Verify G+)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/verify-g-plus/",
+    "description": "Measures general cognitive ability through numerical, deductive, and inductive reasoning.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "36 mins",
+    "skills": [
+      "numerical reasoning",
+      "deductive reasoning",
+      "inductive reasoning",
+      "problem solving"
+    ],
+    "keywords": [
+      "verify",
+      "cognitive",
+      "ability",
+      "reasoning",
+      "general"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/numerical-reasoning/",
+    "description": "Evaluates ability to interpret statistical data, graphs, and tables.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "25 mins",
+    "skills": [
+      "numerical reasoning",
+      "data analysis",
+      "statistical interpretation"
+    ],
+    "keywords": [
+      "numerical",
+      "math",
+      "data",
+      "statistics",
+      "reasoning"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/verbal-reasoning/",
+    "description": "Assesses comprehension and ability to draw logical conclusions from written info.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "30 mins",
+    "skills": [
+      "verbal reasoning",
+      "reading comprehension",
+      "logical deduction"
+    ],
+    "keywords": [
+      "verbal",
+      "reading",
+      "comprehension",
+      "logic",
+      "reasoning"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/inductive-reasoning/",
+    "description": "Tests ability to identify patterns and sequences, assessing fluid intelligence.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "25 mins",
+    "skills": [
+      "inductive reasoning",
+      "pattern recognition",
+      "fluid intelligence"
+    ],
+    "keywords": [
+      "inductive",
+      "patterns",
+      "sequences",
+      "logic"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/deductive-reasoning/",
+    "description": "Measures ability to apply logic and rules to reach sound conclusions.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "20 mins",
+    "skills": [
+      "deductive reasoning",
+      "logical thinking",
+      "rule application"
+    ],
+    "keywords": [
+      "deductive",
+      "logic",
+      "rules",
+      "conclusions"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Checking",
+    "url": "https://www.shl.com/solutions/products/product-catalog/verify-checking/",
+    "description": "Assesses speed and accuracy in checking detailed information for errors.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "20 mins",
+    "skills": [
+      "attention to detail",
+      "accuracy",
+      "speed",
+      "data checking"
+    ],
+    "keywords": [
+      "checking",
+      "accuracy",
+      "detail",
+      "errors",
+      "clerical"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Calculation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/verify-calculation/",
+    "description": "Tests basic and intermediate mathematical calculation ability.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "20 mins",
+    "skills": [
+      "arithmetic",
+      "calculation",
+      "mathematics"
+    ],
+    "keywords": [
+      "calculation",
+      "math",
+      "arithmetic",
+      "numerical"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Mechanical Comprehension",
+    "url": "https://www.shl.com/solutions/products/product-catalog/mechanical-comprehension/",
+    "description": "Assesses understanding of basic mechanical and physical principles.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "mechanical reasoning",
+      "physics",
+      "spatial awareness"
+    ],
+    "keywords": [
+      "mechanical",
+      "physics",
+      "engineering",
+      "spatial"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Spatial Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/spatial-reasoning/",
+    "description": "Tests ability to visualize and manipulate shapes in 2D and 3D space.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "spatial reasoning",
+      "visualization",
+      "3d manipulation"
+    ],
+    "keywords": [
+      "spatial",
+      "shapes",
+      "visualization",
+      "3d"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Graduate 8.0",
+    "url": "https://www.shl.com/solutions/products/product-catalog/graduate-8/",
+    "description": "Comprehensive cognitive battery for graduate-level recruitment.",
+    "test_type": "Cognitive",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "36 mins",
+    "skills": [
+      "numerical reasoning",
+      "verbal reasoning",
+      "inductive reasoning"
+    ],
+    "keywords": [
+      "graduate",
+      "cognitive",
+      "battery",
+      "campus",
+      "entry-level"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Occupational Personality Questionnaire (OPQ32)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/opq32/",
+    "description": "Comprehensive personality assessment measuring 32 traits predictive of workplace behavior and culture fit.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25-30 mins",
+    "skills": [
+      "communication",
+      "leadership",
+      "teamwork",
+      "resilience",
+      "adaptability"
+    ],
+    "keywords": [
+      "opq",
+      "opq32",
+      "personality",
+      "behavior",
+      "culture fit",
+      "traits"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Motivation Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/motivation-questionnaire/",
+    "description": "Assesses what drives and energizes an individual in the workplace.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "motivation",
+      "drive",
+      "engagement"
+    ],
+    "keywords": [
+      "mq",
+      "motivation",
+      "drive",
+      "engagement",
+      "retention"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "RemoteWorkQ",
+    "url": "https://www.shl.com/solutions/products/product-catalog/remoteworkq/",
+    "description": "Assesses behavioral competencies for thriving in remote work environments.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "15 mins",
+    "skills": [
+      "remote work",
+      "self-management",
+      "adaptability",
+      "communication"
+    ],
+    "keywords": [
+      "remote",
+      "wfh",
+      "self-management",
+      "virtual"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Global Personality Inventory (GPI)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/gpi/",
+    "description": "Cross-culturally validated personality assessment for international hiring.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "30 mins",
+    "skills": [
+      "cross-cultural",
+      "personality",
+      "global leadership"
+    ],
+    "keywords": [
+      "gpi",
+      "global",
+      "personality",
+      "international",
+      "diversity"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "CCSQ (Customer Contact Styles Questionnaire)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/ccsq/",
+    "description": "Personality assessment designed for customer-facing roles.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "customer focus",
+      "communication",
+      "service orientation"
+    ],
+    "keywords": [
+      "ccsq",
+      "customer",
+      "contact",
+      "service",
+      "personality"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Dependability & Safety Instrument (DSI)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/dsi/",
+    "description": "Identifies candidates likely to demonstrate safe, dependable, and productive behaviors.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "dependability",
+      "safety",
+      "reliability",
+      "integrity"
+    ],
+    "keywords": [
+      "dsi",
+      "dependability",
+      "safety",
+      "reliability",
+      "risk"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Work Strengths",
+    "url": "https://www.shl.com/solutions/products/product-catalog/work-strengths/",
+    "description": "Quick personality screener highlighting key workplace strengths.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "10 mins",
+    "skills": [
+      "strengths",
+      "personality",
+      "culture fit"
+    ],
+    "keywords": [
+      "strengths",
+      "quick",
+      "screener",
+      "personality"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Emotional Intelligence Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/emotional-intelligence/",
+    "description": "Measures ability to perceive, understand, and manage emotions.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "emotional intelligence",
+      "empathy",
+      "self-awareness",
+      "social skills"
+    ],
+    "keywords": [
+      "eq",
+      "emotional",
+      "intelligence",
+      "empathy",
+      "self-awareness"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Leadership Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/leadership-assessment/",
+    "description": "Evaluates leadership potential across key competency dimensions.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "30 mins",
+    "skills": [
+      "leadership",
+      "strategic thinking",
+      "people development",
+      "change management"
+    ],
+    "keywords": [
+      "leadership",
+      "executive",
+      "management",
+      "potential",
+      "competency"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Sales Personality Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sales-personality/",
+    "description": "Personality assessment tailored for sales roles measuring drive and resilience.",
+    "test_type": "Personality",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "sales drive",
+      "resilience",
+      "persuasion",
+      "competitiveness"
+    ],
+    "keywords": [
+      "sales",
+      "personality",
+      "drive",
+      "resilience",
+      "hunter"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Situational Judgment Test (SJT) - Manager",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sjt-manager/",
+    "description": "Realistic managerial scenarios evaluating decision-making and leadership.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "30 mins",
+    "skills": [
+      "decision making",
+      "judgment",
+      "leadership",
+      "conflict resolution"
+    ],
+    "keywords": [
+      "sjt",
+      "situational",
+      "judgment",
+      "manager",
+      "leadership"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Situational Judgment Test (SJT) - Graduate",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sjt-graduate/",
+    "description": "Decision-making scenarios tailored for entry-level and graduate roles.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "decision making",
+      "judgment",
+      "professionalism",
+      "adaptability"
+    ],
+    "keywords": [
+      "sjt",
+      "graduate",
+      "entry-level",
+      "scenarios",
+      "judgment"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Sales Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sales-scenarios/",
+    "description": "Evaluates sales acumen through realistic sales cycle scenarios.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "35 mins",
+    "skills": [
+      "sales",
+      "negotiation",
+      "persuasion",
+      "client management"
+    ],
+    "keywords": [
+      "sales",
+      "selling",
+      "scenarios",
+      "negotiation",
+      "b2b"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Customer Service Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/customer-service-scenarios/",
+    "description": "Evaluates handling of customer complaints and service recovery.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "customer service",
+      "empathy",
+      "problem solving",
+      "communication"
+    ],
+    "keywords": [
+      "customer",
+      "service",
+      "scenarios",
+      "support",
+      "call center"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Universal Competency Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/ucr/",
+    "description": "Maps assessment results to a universal competency framework.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "N/A",
+    "skills": [
+      "competencies",
+      "performance prediction",
+      "talent management"
+    ],
+    "keywords": [
+      "ucr",
+      "competency",
+      "framework",
+      "universal",
+      "report"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Managerial SJT - Call Center",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sjt-call-center/",
+    "description": "Evaluates supervisory decision-making in call center environments.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "supervision",
+      "call center management",
+      "escalation handling"
+    ],
+    "keywords": [
+      "sjt",
+      "call center",
+      "supervisor",
+      "management"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Teamwork Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/teamwork-scenarios/",
+    "description": "Assesses collaborative decision-making and teamwork behavior.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "25 mins",
+    "skills": [
+      "teamwork",
+      "collaboration",
+      "group dynamics"
+    ],
+    "keywords": [
+      "teamwork",
+      "collaboration",
+      "team",
+      "scenarios"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Conflict Resolution SJT",
+    "url": "https://www.shl.com/solutions/products/product-catalog/conflict-resolution-sjt/",
+    "description": "Evaluates approaches to workplace conflict and negotiation.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "conflict resolution",
+      "negotiation",
+      "mediation"
+    ],
+    "keywords": [
+      "conflict",
+      "resolution",
+      "negotiation",
+      "workplace"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Safety SJT",
+    "url": "https://www.shl.com/solutions/products/product-catalog/safety-sjt/",
+    "description": "Evaluates safety-related decision-making in industrial environments.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "safety awareness",
+      "risk assessment",
+      "compliance"
+    ],
+    "keywords": [
+      "safety",
+      "industrial",
+      "risk",
+      "sjt",
+      "compliance"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Ethical Decision Making SJT",
+    "url": "https://www.shl.com/solutions/products/product-catalog/ethical-sjt/",
+    "description": "Assesses judgment in ethical dilemmas in the workplace.",
+    "test_type": "Behavioral",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "ethics",
+      "integrity",
+      "compliance",
+      "judgment"
+    ],
+    "keywords": [
+      "ethics",
+      "integrity",
+      "compliance",
+      "judgment",
+      "dilemma"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/java-8/",
+    "description": "Evaluates Java 8 proficiency including streams, lambdas, and OOP.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "java",
+      "java 8",
+      "backend development",
+      "oop"
+    ],
+    "keywords": [
+      "java",
+      "programming",
+      "backend",
+      "developer",
+      "coding"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Python 3 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/python-3/",
+    "description": "Core Python 3 skills including data structures, algorithms, and standard libraries.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "python",
+      "programming",
+      "backend development",
+      "data analysis"
+    ],
+    "keywords": [
+      "python",
+      "programming",
+      "coding",
+      "developer",
+      "scripting"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/javascript/",
+    "description": "Tests JavaScript fundamentals including ES6+, DOM, and async programming.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "javascript",
+      "es6",
+      "dom",
+      "async programming"
+    ],
+    "keywords": [
+      "javascript",
+      "js",
+      "frontend",
+      "web",
+      "developer"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "C# Programming (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/csharp/",
+    "description": "Evaluates C# language proficiency and .NET concepts.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "c#",
+      "dotnet",
+      "oop",
+      "backend development"
+    ],
+    "keywords": [
+      "csharp",
+      "c#",
+      "dotnet",
+      ".net",
+      "developer"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "C++ Programming (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/cpp/",
+    "description": "Tests C++ including memory management, STL, and OOP.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "c++",
+      "memory management",
+      "stl",
+      "systems programming"
+    ],
+    "keywords": [
+      "cpp",
+      "c++",
+      "systems",
+      "performance",
+      "developer"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "C Programming (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/c-programming/",
+    "description": "Evaluates C language skills including pointers and memory.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "c",
+      "pointers",
+      "memory management",
+      "systems programming"
+    ],
+    "keywords": [
+      "c",
+      "programming",
+      "embedded",
+      "systems"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sql/",
+    "description": "Tests SQL querying skills including joins, subqueries, and aggregation.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "sql",
+      "database",
+      "querying",
+      "data analysis"
+    ],
+    "keywords": [
+      "sql",
+      "database",
+      "query",
+      "data",
+      "backend"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "React.js (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/react-js/",
+    "description": "Tests React.js proficiency including components, hooks, and state management.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "react",
+      "javascript",
+      "frontend development",
+      "ui"
+    ],
+    "keywords": [
+      "react",
+      "reactjs",
+      "frontend",
+      "javascript",
+      "web"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Angular (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/angular/",
+    "description": "Evaluates Angular framework knowledge including components and services.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "angular",
+      "typescript",
+      "frontend development"
+    ],
+    "keywords": [
+      "angular",
+      "frontend",
+      "typescript",
+      "spa",
+      "web"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Node.js (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/nodejs/",
+    "description": "Tests server-side JavaScript with Node.js.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "nodejs",
+      "javascript",
+      "backend development",
+      "api"
+    ],
+    "keywords": [
+      "nodejs",
+      "node",
+      "backend",
+      "javascript",
+      "server"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Spring Boot (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/spring-boot/",
+    "description": "Assesses Spring Boot framework including REST APIs and microservices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "spring boot",
+      "java",
+      "backend development",
+      "microservices"
+    ],
+    "keywords": [
+      "spring",
+      "spring boot",
+      "java",
+      "backend",
+      "api"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "TypeScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/typescript/",
+    "description": "Evaluates TypeScript proficiency including types and interfaces.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "typescript",
+      "javascript",
+      "frontend development"
+    ],
+    "keywords": [
+      "typescript",
+      "ts",
+      "javascript",
+      "types"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Vue.js (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/vuejs/",
+    "description": "Tests Vue.js framework knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "vue",
+      "javascript",
+      "frontend development"
+    ],
+    "keywords": [
+      "vue",
+      "vuejs",
+      "frontend",
+      "javascript"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Ruby on Rails (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/ruby-on-rails/",
+    "description": "Evaluates Ruby on Rails web development skills.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "ruby",
+      "rails",
+      "web development"
+    ],
+    "keywords": [
+      "ruby",
+      "rails",
+      "web",
+      "backend"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "PHP (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/php/",
+    "description": "Tests PHP programming skills.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "php",
+      "web development",
+      "backend"
+    ],
+    "keywords": [
+      "php",
+      "web",
+      "backend",
+      "developer"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Kotlin (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/kotlin/",
+    "description": "Evaluates Kotlin programming for Android and backend.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "kotlin",
+      "android",
+      "jvm",
+      "mobile development"
+    ],
+    "keywords": [
+      "kotlin",
+      "android",
+      "jvm",
+      "mobile"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Swift (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/swift/",
+    "description": "Tests Swift programming for iOS development.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "swift",
+      "ios",
+      "mobile development"
+    ],
+    "keywords": [
+      "swift",
+      "ios",
+      "apple",
+      "mobile"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Go (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/golang/",
+    "description": "Tests Go programming including concurrency and microservices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "go",
+      "golang",
+      "concurrency",
+      "microservices"
+    ],
+    "keywords": [
+      "go",
+      "golang",
+      "backend",
+      "cloud",
+      "microservices"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Scala (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/scala/",
+    "description": "Evaluates Scala programming and functional programming concepts.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "scala",
+      "functional programming",
+      "jvm"
+    ],
+    "keywords": [
+      "scala",
+      "functional",
+      "jvm",
+      "spark"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "R Programming (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/r-programming/",
+    "description": "Tests R programming for statistical analysis.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "r",
+      "statistics",
+      "data analysis",
+      "visualization"
+    ],
+    "keywords": [
+      "r",
+      "statistics",
+      "data",
+      "analytics"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Machine Learning (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/machine-learning/",
+    "description": "Assesses ML concepts including supervised/unsupervised learning.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "machine learning",
+      "ai",
+      "data science",
+      "algorithms"
+    ],
+    "keywords": [
+      "ml",
+      "machine learning",
+      "ai",
+      "deep learning",
+      "models"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Data Science - Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/data-science-python/",
+    "description": "Practical data manipulation and ML using pandas, scikit-learn.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "60 mins",
+    "skills": [
+      "python",
+      "data science",
+      "machine learning",
+      "pandas",
+      "numpy"
+    ],
+    "keywords": [
+      "data science",
+      "python",
+      "analytics",
+      "pandas",
+      "ml"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "AWS (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/aws/",
+    "description": "Tests Amazon Web Services cloud platform knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "aws",
+      "cloud computing",
+      "infrastructure"
+    ],
+    "keywords": [
+      "aws",
+      "amazon",
+      "cloud",
+      "devops",
+      "infrastructure"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Microsoft Azure (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/azure/",
+    "description": "Evaluates Azure cloud services knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "azure",
+      "cloud computing",
+      "microsoft"
+    ],
+    "keywords": [
+      "azure",
+      "microsoft",
+      "cloud",
+      "devops"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Docker (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/docker/",
+    "description": "Tests containerization concepts with Docker.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "docker",
+      "containers",
+      "devops"
+    ],
+    "keywords": [
+      "docker",
+      "containers",
+      "devops",
+      "microservices"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Kubernetes (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/kubernetes/",
+    "description": "Evaluates container orchestration with Kubernetes.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "kubernetes",
+      "container orchestration",
+      "devops"
+    ],
+    "keywords": [
+      "kubernetes",
+      "k8s",
+      "containers",
+      "devops",
+      "cloud"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "DevOps (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/devops/",
+    "description": "Assesses DevOps practices including CI/CD and infrastructure.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "devops",
+      "ci/cd",
+      "automation",
+      "infrastructure"
+    ],
+    "keywords": [
+      "devops",
+      "ci",
+      "cd",
+      "automation",
+      "pipeline"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Selenium (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/selenium/",
+    "description": "Tests automated testing with Selenium framework.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "selenium",
+      "test automation",
+      "qa"
+    ],
+    "keywords": [
+      "selenium",
+      "testing",
+      "automation",
+      "qa",
+      "web"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Git (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/git/",
+    "description": "Evaluates version control with Git.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "git",
+      "version control",
+      "collaboration"
+    ],
+    "keywords": [
+      "git",
+      "github",
+      "version control",
+      "branching"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "MongoDB (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/mongodb/",
+    "description": "Tests NoSQL database skills with MongoDB.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "mongodb",
+      "nosql",
+      "database"
+    ],
+    "keywords": [
+      "mongodb",
+      "nosql",
+      "database",
+      "document"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "PostgreSQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/postgresql/",
+    "description": "Evaluates PostgreSQL database management.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "postgresql",
+      "sql",
+      "database management"
+    ],
+    "keywords": [
+      "postgresql",
+      "postgres",
+      "sql",
+      "database"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Power BI (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/power-bi/",
+    "description": "Tests data visualization with Power BI.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "power bi",
+      "data visualization",
+      "business intelligence"
+    ],
+    "keywords": [
+      "powerbi",
+      "power bi",
+      "dashboard",
+      "visualization",
+      "bi"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Tableau (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/tableau/",
+    "description": "Evaluates data visualization with Tableau.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "tableau",
+      "data visualization",
+      "analytics"
+    ],
+    "keywords": [
+      "tableau",
+      "visualization",
+      "dashboard",
+      "analytics"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Apache Spark (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/apache-spark/",
+    "description": "Tests big data processing with Apache Spark.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "spark",
+      "big data",
+      "distributed computing"
+    ],
+    "keywords": [
+      "spark",
+      "big data",
+      "hadoop",
+      "distributed"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Cybersecurity (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/cybersecurity/",
+    "description": "Assesses cybersecurity knowledge and best practices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "cybersecurity",
+      "network security",
+      "information security"
+    ],
+    "keywords": [
+      "cybersecurity",
+      "security",
+      "infosec",
+      "network"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Linux Administration (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/linux-admin/",
+    "description": "Tests Linux system administration skills.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "linux",
+      "system administration",
+      "shell scripting"
+    ],
+    "keywords": [
+      "linux",
+      "sysadmin",
+      "unix",
+      "shell",
+      "server"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Agile Software Development (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/agile/",
+    "description": "Evaluates Agile methodology knowledge including Scrum and Kanban.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "agile",
+      "scrum",
+      "kanban",
+      "project management"
+    ],
+    "keywords": [
+      "agile",
+      "scrum",
+      "kanban",
+      "sprint",
+      "methodology"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "RESTful Web Services (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/restful-api/",
+    "description": "Tests REST API design and implementation knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "rest api",
+      "web services",
+      "http",
+      "api design"
+    ],
+    "keywords": [
+      "rest",
+      "api",
+      "web services",
+      "http",
+      "endpoints"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Microservices Architecture (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/microservices/",
+    "description": "Evaluates microservices design patterns and best practices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "microservices",
+      "distributed systems",
+      "api"
+    ],
+    "keywords": [
+      "microservices",
+      "architecture",
+      "distributed",
+      "scaling"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Software Testing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/software-testing/",
+    "description": "Assesses software testing methodologies and best practices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "testing",
+      "qa",
+      "test design",
+      "bug analysis"
+    ],
+    "keywords": [
+      "testing",
+      "qa",
+      "quality",
+      "bugs",
+      "test cases"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Project Management Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/project-management/",
+    "description": "Tests project management principles and methodologies.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "project management",
+      "planning",
+      "risk management",
+      "stakeholder management"
+    ],
+    "keywords": [
+      "project",
+      "management",
+      "pmp",
+      "planning",
+      "risk"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Business Communication (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/business-communication/",
+    "description": "Evaluates written and verbal business communication skills.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "30 mins",
+    "skills": [
+      "business communication",
+      "writing",
+      "presentation"
+    ],
+    "keywords": [
+      "communication",
+      "writing",
+      "business",
+      "professional"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Financial Analysis (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/financial-analysis/",
+    "description": "Tests financial analysis and accounting knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "financial analysis",
+      "accounting",
+      "budgeting"
+    ],
+    "keywords": [
+      "finance",
+      "accounting",
+      "analysis",
+      "budgeting"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Marketing Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/marketing-knowledge/",
+    "description": "Evaluates marketing concepts and digital marketing skills.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "marketing",
+      "digital marketing",
+      "brand management"
+    ],
+    "keywords": [
+      "marketing",
+      "digital",
+      "brand",
+      "advertising"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Human Resources Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/hr-knowledge/",
+    "description": "Tests HR management principles and labor law knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "hr management",
+      "talent acquisition",
+      "labor law"
+    ],
+    "keywords": [
+      "hr",
+      "human resources",
+      "talent",
+      "recruitment"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Sales Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sales-knowledge/",
+    "description": "Evaluates sales methodology and CRM knowledge.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "sales",
+      "crm",
+      "pipeline management",
+      "prospecting"
+    ],
+    "keywords": [
+      "sales",
+      "crm",
+      "pipeline",
+      "prospecting",
+      "closing"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Supply Chain Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/supply-chain/",
+    "description": "Tests supply chain and logistics management concepts.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "supply chain",
+      "logistics",
+      "inventory management"
+    ],
+    "keywords": [
+      "supply chain",
+      "logistics",
+      "inventory",
+      "procurement"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Healthcare Industry Knowledge (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/healthcare-knowledge/",
+    "description": "Evaluates healthcare industry regulations and practices.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "healthcare",
+      "medical knowledge",
+      "compliance"
+    ],
+    "keywords": [
+      "healthcare",
+      "medical",
+      "hipaa",
+      "clinical"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "AI Skills (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/ai-skills/",
+    "description": "Assesses knowledge of AI concepts, tools, and ethical considerations.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "artificial intelligence",
+      "machine learning",
+      "ai ethics"
+    ],
+    "keywords": [
+      "ai",
+      "artificial intelligence",
+      "llm",
+      "deep learning"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Data Structures and Algorithms (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/dsa/",
+    "description": "Evaluates core CS fundamentals.",
+    "test_type": "Skills",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "40 mins",
+    "skills": [
+      "data structures",
+      "algorithms",
+      "problem solving",
+      "complexity"
+    ],
+    "keywords": [
+      "dsa",
+      "algorithms",
+      "data structures",
+      "leetcode",
+      "coding"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Automata (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata/",
+    "description": "Interactive coding simulation assessing algorithm implementation.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "60 mins",
+    "skills": [
+      "algorithms",
+      "coding",
+      "problem solving"
+    ],
+    "keywords": [
+      "automata",
+      "coding",
+      "simulation",
+      "algorithm",
+      "ide"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Automata Pro (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata-pro/",
+    "description": "Advanced coding simulation with complex problem solving.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "90 mins",
+    "skills": [
+      "advanced algorithms",
+      "system design",
+      "coding"
+    ],
+    "keywords": [
+      "automata",
+      "pro",
+      "advanced",
+      "coding",
+      "simulation"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Automata - Fix (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata-fix/",
+    "description": "Bug-fixing simulation requiring debugging and code analysis skills.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "45 mins",
+    "skills": [
+      "debugging",
+      "code analysis",
+      "bug fixing"
+    ],
+    "keywords": [
+      "automata",
+      "fix",
+      "debugging",
+      "bugs",
+      "code review"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Automata - SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata-sql/",
+    "description": "Interactive SQL query writing simulation.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "45 mins",
+    "skills": [
+      "sql",
+      "database",
+      "query writing"
+    ],
+    "keywords": [
+      "automata",
+      "sql",
+      "database",
+      "query",
+      "simulation"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Automata Front End (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata-frontend/",
+    "description": "Frontend coding simulation in HTML/CSS/JS.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "60 mins",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "frontend"
+    ],
+    "keywords": [
+      "automata",
+      "frontend",
+      "html",
+      "css",
+      "javascript",
+      "web"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Automata Data Science (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/automata-data-science/",
+    "description": "Data science coding simulation with real datasets.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "60 mins",
+    "skills": [
+      "data science",
+      "python",
+      "statistics",
+      "ml"
+    ],
+    "keywords": [
+      "automata",
+      "data science",
+      "python",
+      "analytics"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Coding Simulation - Backend",
+    "url": "https://www.shl.com/solutions/products/product-catalog/coding-sim-backend/",
+    "description": "IDE assessment for algorithmic solutions and business logic.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "75 mins",
+    "skills": [
+      "algorithms",
+      "data structures",
+      "backend development"
+    ],
+    "keywords": [
+      "coding",
+      "simulation",
+      "backend",
+      "ide",
+      "algorithms"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Coding Simulation - Frontend",
+    "url": "https://www.shl.com/solutions/products/product-catalog/coding-sim-frontend/",
+    "description": "IDE assessment for building UI components and fixing bugs.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "60 mins",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "frontend development",
+      "debugging"
+    ],
+    "keywords": [
+      "coding",
+      "simulation",
+      "frontend",
+      "ide",
+      "web"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Customer Service Simulation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/customer-service-sim/",
+    "description": "Simulation assessing customer interaction and problem resolution.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "30 mins",
+    "skills": [
+      "customer service",
+      "communication",
+      "empathy",
+      "problem solving"
+    ],
+    "keywords": [
+      "customer",
+      "service",
+      "simulation",
+      "call center"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "SVAR - Spoken English",
+    "url": "https://www.shl.com/solutions/products/product-catalog/svar-spoken-english/",
+    "description": "Automated spoken English proficiency assessment.",
+    "test_type": "Simulation",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "20 mins",
+    "skills": [
+      "spoken english",
+      "communication",
+      "pronunciation",
+      "fluency"
+    ],
+    "keywords": [
+      "svar",
+      "spoken",
+      "english",
+      "voice",
+      "communication"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Account Manager Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/account-manager-solution/",
+    "description": "Comprehensive assessment battery for account manager roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "sales",
+      "relationship management",
+      "strategic thinking",
+      "communication"
+    ],
+    "keywords": [
+      "account manager",
+      "sales",
+      "b2b",
+      "relationship"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Administrative Professional - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/admin-professional/",
+    "description": "Assessment for administrative and office support roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "administration",
+      "organization",
+      "attention to detail",
+      "communication"
+    ],
+    "keywords": [
+      "admin",
+      "administrative",
+      "office",
+      "clerical"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Branch Manager Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/branch-manager/",
+    "description": "Assessment battery for branch and location manager roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "management",
+      "leadership",
+      "financial acumen",
+      "customer service"
+    ],
+    "keywords": [
+      "branch",
+      "manager",
+      "retail",
+      "banking"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Cashier Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/cashier-solution/",
+    "description": "Assessment for cashier and point-of-sale roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "varies",
+    "skills": [
+      "customer service",
+      "numerical ability",
+      "attention to detail"
+    ],
+    "keywords": [
+      "cashier",
+      "retail",
+      "pos",
+      "customer service"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Contact Center Agent Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/contact-center-agent/",
+    "description": "Assessment for customer contact center agents.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "varies",
+    "skills": [
+      "customer service",
+      "communication",
+      "multitasking",
+      "problem solving"
+    ],
+    "keywords": [
+      "contact center",
+      "call center",
+      "agent",
+      "customer"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Technology Professional Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/tech-professional/",
+    "description": "Comprehensive assessment for technology roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "technical skills",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "keywords": [
+      "technology",
+      "it",
+      "developer",
+      "engineer"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Graduate Hiring Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/graduate-hiring/",
+    "description": "Assessment battery designed for campus and graduate recruitment.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "cognitive ability",
+      "personality",
+      "potential",
+      "adaptability"
+    ],
+    "keywords": [
+      "graduate",
+      "campus",
+      "entry-level",
+      "hiring",
+      "fresh"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Manager Hiring Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/manager-hiring/",
+    "description": "Comprehensive assessment for managerial hiring across industries.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "leadership",
+      "decision making",
+      "strategic thinking",
+      "people management"
+    ],
+    "keywords": [
+      "manager",
+      "leadership",
+      "hiring",
+      "management"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/sales-rep-solution/",
+    "description": "Assessment battery for sales representative roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration": "varies",
+    "skills": [
+      "sales",
+      "persuasion",
+      "resilience",
+      "goal orientation"
+    ],
+    "keywords": [
+      "sales",
+      "representative",
+      "hunter",
+      "quota",
+      "revenue"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Apprentice 8.0 Job Focused Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/apprentice-8/",
+    "description": "Assessment for apprenticeship and early career roles.",
+    "test_type": "Job-Focused",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration": "varies",
+    "skills": [
+      "learning agility",
+      "basic skills",
+      "work ethic",
+      "adaptability"
+    ],
+    "keywords": [
+      "apprentice",
+      "early career",
+      "entry-level",
+      "trainee"
+    ]
+  }
+]
